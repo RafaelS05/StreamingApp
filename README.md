@@ -9,7 +9,7 @@ This backend is one of three components in the StreamingApp project:
 | **streaming-app-gestion** | Net core 10 | REST API for backend | https://github.com/RafaelS05/streaming-app-gestion |
 | **VoiceRecognition** | Python FastAPI | Voice biometric microservice | https://github.com/RafaelS05/streaming-app-voice-recognition |
 | **streaming-app-auth** | Spring Boot 4 | User auth | https://github.com/RafaelS05/streaming-app-auth |
-| **streaming-app-front-end** | Next.js | User interface | https://github.com/RafaelS05/streaming-app-front-end |
+| **streaming-app-front-end https://github.com/RafaelS05/streaming-app-front-end** | Next.js | User interface |
 
 ---
 
